@@ -19,10 +19,16 @@ int ft_find_next_prime(int nb)
 		i++;
 	return i;
 }
-
-#include <stdio.h>
-
-int main()
-{
-	printf("%d\n", ft_find_next_prime(100));
-}
+//
+//#include <stdio.h>
+//
+//int main()
+//{
+//	int i = 0;
+//
+//	while( i < 100)
+//	{
+//		printf("%d\n", ft_find_next_prime(i));
+//		i++;
+//	}
+//}
